@@ -1,0 +1,37 @@
+From: noreply@notification.bank-name.com
+To: customer@example.com
+Subject: Transaction Alert - Unusual Activity
+Date: Mon, 18 Feb 2024 15:30:00 GMT
+Return-Path: <noreply@bank-name.com>
+Message-ID: <security-alert-2024@bank-secure.com>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+Dear Valued Customer,
+
+This is an automated security alert from [Bank Name].
+
+A large withdrawal request has been initiated on your account. If this was not authorized by you, please contact us immediately.
+
+Authorized Withdrawal Request:
+- Amount: $5,000
+- Date Requested: Feb 18, 2024
+- Time: 15:25 GMT
+
+To verify this transaction or report it as unauthorized:
+1. Do NOT reply to this email
+2. Call our customer support immediately: 1-800-555-BANK (1-800-555-2265)
+3. Or visit us in person at your nearest branch
+4. Never share your PIN, passwords, or account numbers via email
+
+If you authorized this withdrawal, no further action is needed.
+
+Security Tips:
+- We will never ask for your password via email
+- Bank employees never request PIN numbers
+- Always verify requests by calling our official number
+
+Best regards,
+[Bank Name] Security Team
+
+P.S. This automated alert was generated for your protection. Please contact our fraud department if you have concerns.

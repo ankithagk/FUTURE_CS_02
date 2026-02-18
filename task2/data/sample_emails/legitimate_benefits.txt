@@ -1,0 +1,32 @@
+From: hr@company.com
+To: all-staff@company.com
+Subject: New Health Insurance Plan Enrollment - Action Required
+Date: Tue, 19 Feb 2024 08:00:00 GMT
+Return-Path: <hr@company.com>
+Message-ID: <benefits-2024@company.com>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+Dear Team Members,
+
+Our annual benefits enrollment period is now open. You have until March 15, 2024, to select your health insurance, dental, and vision plans for the upcoming year.
+
+Please visit the benefits portal to review plan options and make your selections:
+https://benefits.company.com/enrollment
+
+Your current plans will remain in effect until March 31, 2024, if you don't make any changes by March 15.
+
+What's new this year:
+- Enhanced mental health coverage
+- New preventive care benefits
+- Improved prescription drug coverage
+
+Questions? Contact HR at hr@company.com or visit the benefits office (Building A, Room 201).
+
+Key Dates:
+- Enrollment Opens: February 19, 2024
+- Enrollment Closes: March 15, 2024 at 5:00 PM
+- New Plans Effective: April 1, 2024
+
+Thank you,
+Human Resources Department

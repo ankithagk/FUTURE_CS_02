@@ -1,0 +1,454 @@
+{
+  "timestamp": "2026-02-18T21:48:25.841003",
+  "email_preview": {
+    "subject": "Welcome to GitHub",
+    "from": "support@github.com",
+    "to": "developer@example.com"
+  },
+  "analysis_results": {
+    "headers": {
+      "basic_headers": {
+        "from": "support@github.com",
+        "to": "developer@example.com",
+        "subject": "Welcome to GitHub",
+        "date": "Mon, 18 Feb 2024 12:00:00 GMT"
+      },
+      "sender_info": {
+        "from_header": "support@github.com",
+        "return_path": "<noreply@github.com>",
+        "from_domain": "github.com",
+        "return_path_domain": "github.com",
+        "domains_match": true
+      },
+      "spf_analysis": {
+        "authentication_results": "",
+        "received_spf": "",
+        "spf_pass": false,
+        "spf_fail": false,
+        "spf_neutral": false,
+        "spf_softfail": false
+      },
+      "dkim_analysis": {
+        "dkim_signature_present": false,
+        "dkim_status": "unknown",
+        "dkim_domain": ""
+      },
+      "routing_analysis": {
+        "hop_count": 0,
+        "received_chain": [],
+        "suspicious_routing": false,
+        "origin_ip": ""
+      },
+      "header_risk_score": 0.0
+    },
+    "urls_domains": {
+      "urls_found": [
+        "https://github.com/settings/profile",
+        "https://github.community",
+        "https://github.com/settings/security",
+        "github.com",
+        "docs.github",
+        "https://docs.github.com/en/get-started",
+        "github.community",
+        "https://support.github.com",
+        "example.com",
+        "support.github"
+      ],
+      "url_count": 10,
+      "domains_analysis": [
+        {
+          "domain": "github.com",
+          "reputation": {
+            "domain": "github.com",
+            "is_legitimate": true,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "https://github.com/settings/profile",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "https://github.com/settings/profile",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "github.community",
+          "reputation": {
+            "domain": "github.community",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "https://github.community",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "https://github.community",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "github.com",
+          "reputation": {
+            "domain": "github.com",
+            "is_legitimate": true,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "https://github.com/settings/security",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "https://github.com/settings/security",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "github.com",
+          "reputation": {
+            "domain": "github.com",
+            "is_legitimate": true,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "github.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "github.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "docs.github",
+          "reputation": {
+            "domain": "docs.github",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "docs.github",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "docs.github",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "docs.github.com",
+          "reputation": {
+            "domain": "docs.github.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "https://docs.github.com/en/get-started",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "https://docs.github.com/en/get-started",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "github.community",
+          "reputation": {
+            "domain": "github.community",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "github.community",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "github.community",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "support.github.com",
+          "reputation": {
+            "domain": "support.github.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "https://support.github.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "https://support.github.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "example.com",
+          "reputation": {
+            "domain": "example.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "example.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "example.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "support.github",
+          "reputation": {
+            "domain": "support.github",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "support.github",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "support.github",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        }
+      ],
+      "shortened_urls": {
+        "detected_shortened_urls": [],
+        "risk_level": "low",
+        "explanation": "Shortened URLs hide destination - impossible to verify legitimacy"
+      },
+      "risk_score": 0.19999999999999998
+    },
+    "content": {
+      "urgency_analysis": {
+        "urgency_keywords_found": [],
+        "keyword_count": 0,
+        "has_urgency_language": false,
+        "risk_level": "low"
+      },
+      "financial_analysis": {
+        "financial_keywords_found": [],
+        "suspicious_requests_found": [],
+        "keyword_count": 0,
+        "has_suspicious_requests": false,
+        "risk_level": "low"
+      },
+      "brand_impersonation": {
+        "impersonated_brands": [],
+        "brand_count": 0,
+        "has_impersonation": false
+      },
+      "login_prompts": {
+        "login_prompts_found": [],
+        "prompt_count": 0,
+        "has_login_prompt": false,
+        "risk_level": "low"
+      },
+      "grammar_spelling": {
+        "spelling_error_count": 0,
+        "found_errors": [],
+        "ALL_CAPS_word_count": 0,
+        "suspicious_grammar": false
+      },
+      "malicious_indicators": {
+        "malicious_keywords_found": [],
+        "keyword_count": 0,
+        "has_malicious_intent": false,
+        "risk_level": "low"
+      },
+      "email_length": {
+        "total_characters": 658,
+        "total_words": 85,
+        "total_lines": 21,
+        "average_line_length": 31.333333333333332,
+        "is_very_short": false,
+        "is_very_long": false
+      },
+      "html_markers": {
+        "html_markers": {
+          "contains_form": false,
+          "contains_input": false,
+          "contains_password_field": false,
+          "contains_hidden_fields": false,
+          "contains_onclick": false,
+          "contains_javascript": false,
+          "contains_iframe": false
+        },
+        "risk_count": 0,
+        "risk_level": "low"
+      },
+      "content_risk_score": 0.0
+    }
+  },
+  "risk_assessment": {
+    "overall_risk_score": 0.05999999999999999,
+    "component_scores": {
+      "header_score": 0.0,
+      "url_domain_score": 0.19999999999999998,
+      "content_score": 0.0
+    },
+    "weight_distribution": {
+      "header_analysis": 0.25,
+      "url_domain_analysis": 0.3,
+      "content_analysis": 0.35,
+      "pattern_matching": 0.1
+    },
+    "classification": "Safe",
+    "risk_factors": {
+      "critical_factors": [],
+      "high_risk_factors": [],
+      "medium_risk_factors": [],
+      "low_risk_factors": []
+    },
+    "summary": {
+      "risk_score": 0.05999999999999999,
+      "classification": "Safe",
+      "total_risk_factors": 0,
+      "critical_factors_count": 0,
+      "high_risk_factors_count": 0,
+      "medium_risk_factors_count": 0,
+      "recommendation": "This email appears to be legitimate. Standard email handling is appropriate.",
+      "confidence": "60%"
+    }
+  },
+  "awareness_report": {
+    "title": "Phishing Awareness Report",
+    "detected_techniques": [
+      {
+        "name": "Spear Phishing",
+        "description": "Targeted phishing emails sent to specific individuals or organizations, often using personal information to appear legitimate.",
+        "indicators_found": [
+          "Email personalized with your name or job title",
+          "References to your company or recent activities",
+          "Specific mentions of colleagues or managers",
+          "Tailored urgency related to your work"
+        ],
+        "prevention_steps": [
+          "Verify sender identity through official channels",
+          "Be suspicious of unexpected urgent requests",
+          "Don't share company details on social media",
+          "Use strong, unique passwords",
+          "Enable multi-factor authentication"
+        ]
+      }
+    ],
+    "relevant_prevention": [
+      "Use strong, unique passwords",
+      "Don't share company details on social media",
+      "Be suspicious of unexpected urgent requests",
+      "Enable multi-factor authentication",
+      "Verify sender identity through official channels"
+    ],
+    "action_summary": {
+      "immediate_actions": [],
+      "follow_up_actions": [],
+      "reporting_suggestion": "Report this email to your IT/Security team with full headers"
+    }
+  },
+  "user_friendly_summary": "\nThis email appears SAFE. \n\nThe email has passed our security checks and shows no major phishing indicators.\nHowever, always use good judgment and verify unexpected requests.\n\nRemember: Be cautious with any email asking for sensitive information.\n            "
+}

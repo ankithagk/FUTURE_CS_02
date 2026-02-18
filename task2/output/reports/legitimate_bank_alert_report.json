@@ -1,0 +1,337 @@
+{
+  "timestamp": "2026-02-18T21:48:25.836997",
+  "email_preview": {
+    "subject": "Transaction Alert - Unusual Activity",
+    "from": "noreply@notification.bank-name.com",
+    "to": "customer@example.com"
+  },
+  "analysis_results": {
+    "headers": {
+      "basic_headers": {
+        "from": "noreply@notification.bank-name.com",
+        "to": "customer@example.com",
+        "subject": "Transaction Alert - Unusual Activity",
+        "date": "Mon, 18 Feb 2024 15:30:00 GMT"
+      },
+      "sender_info": {
+        "from_header": "noreply@notification.bank-name.com",
+        "return_path": "<noreply@bank-name.com>",
+        "from_domain": "notification.bank-name.com",
+        "return_path_domain": "bank-name.com",
+        "domains_match": false
+      },
+      "spf_analysis": {
+        "authentication_results": "",
+        "received_spf": "",
+        "spf_pass": false,
+        "spf_fail": false,
+        "spf_neutral": false,
+        "spf_softfail": false
+      },
+      "dkim_analysis": {
+        "dkim_signature_present": false,
+        "dkim_status": "unknown",
+        "dkim_domain": ""
+      },
+      "routing_analysis": {
+        "hop_count": 0,
+        "received_chain": [],
+        "suspicious_routing": false,
+        "origin_ip": ""
+      },
+      "header_risk_score": 0.15
+    },
+    "urls_domains": {
+      "urls_found": [
+        "bank-name.com",
+        "bank-secure.com",
+        "notification.bank",
+        "-name.com",
+        "example.com"
+      ],
+      "url_count": 5,
+      "domains_analysis": [
+        {
+          "domain": "bank-name.com",
+          "reputation": {
+            "domain": "bank-name.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "bank-name.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "bank-name.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "bank-secure.com",
+          "reputation": {
+            "domain": "bank-secure.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "bank-secure.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "bank-secure.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "notification.bank",
+          "reputation": {
+            "domain": "notification.bank",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "notification.bank",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "notification.bank",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "-name.com",
+          "reputation": {
+            "domain": "-name.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "-name.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "-name.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "example.com",
+          "reputation": {
+            "domain": "example.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "example.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "example.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        }
+      ],
+      "shortened_urls": {
+        "detected_shortened_urls": [],
+        "risk_level": "low",
+        "explanation": "Shortened URLs hide destination - impossible to verify legitimacy"
+      },
+      "risk_score": 0.2
+    },
+    "content": {
+      "urgency_analysis": {
+        "urgency_keywords_found": [],
+        "keyword_count": 0,
+        "has_urgency_language": false,
+        "risk_level": "low"
+      },
+      "financial_analysis": {
+        "financial_keywords_found": [
+          "password",
+          "account number",
+          "pin"
+        ],
+        "suspicious_requests_found": [],
+        "keyword_count": 3,
+        "has_suspicious_requests": false,
+        "risk_level": "high"
+      },
+      "brand_impersonation": {
+        "impersonated_brands": [
+          "bank"
+        ],
+        "brand_count": 1,
+        "has_impersonation": true
+      },
+      "login_prompts": {
+        "login_prompts_found": [],
+        "prompt_count": 0,
+        "has_login_prompt": false,
+        "risk_level": "low"
+      },
+      "grammar_spelling": {
+        "spelling_error_count": 0,
+        "found_errors": [],
+        "ALL_CAPS_word_count": 5,
+        "suspicious_grammar": true
+      },
+      "malicious_indicators": {
+        "malicious_keywords_found": [],
+        "keyword_count": 0,
+        "has_malicious_intent": false,
+        "risk_level": "low"
+      },
+      "email_length": {
+        "total_characters": 969,
+        "total_words": 156,
+        "total_lines": 29,
+        "average_line_length": 33.41379310344828,
+        "is_very_short": false,
+        "is_very_long": false
+      },
+      "html_markers": {
+        "html_markers": {
+          "contains_form": false,
+          "contains_input": false,
+          "contains_password_field": false,
+          "contains_hidden_fields": false,
+          "contains_onclick": false,
+          "contains_javascript": false,
+          "contains_iframe": false
+        },
+        "risk_count": 0,
+        "risk_level": "low"
+      },
+      "content_risk_score": 0.35
+    }
+  },
+  "risk_assessment": {
+    "overall_risk_score": 0.21999999999999997,
+    "component_scores": {
+      "header_score": 0.15,
+      "url_domain_score": 0.2,
+      "content_score": 0.35
+    },
+    "weight_distribution": {
+      "header_analysis": 0.25,
+      "url_domain_analysis": 0.3,
+      "content_analysis": 0.35,
+      "pattern_matching": 0.1
+    },
+    "classification": "Safe",
+    "risk_factors": {
+      "critical_factors": [],
+      "high_risk_factors": [
+        {
+          "category": "Sender Verification",
+          "factor": "Return-Path domain does not match From domain",
+          "severity": "high"
+        }
+      ],
+      "medium_risk_factors": [
+        {
+          "category": "Content Quality",
+          "factor": "Poor grammar/spelling detected (0 errors)",
+          "severity": "medium"
+        }
+      ],
+      "low_risk_factors": []
+    },
+    "summary": {
+      "risk_score": 0.21999999999999997,
+      "classification": "Safe",
+      "total_risk_factors": 2,
+      "critical_factors_count": 0,
+      "high_risk_factors_count": 1,
+      "medium_risk_factors_count": 1,
+      "recommendation": "This email appears to be legitimate. Standard email handling is appropriate.",
+      "confidence": "70%"
+    }
+  },
+  "awareness_report": {
+    "title": "Phishing Awareness Report",
+    "detected_techniques": [
+      {
+        "name": "Spear Phishing",
+        "description": "Targeted phishing emails sent to specific individuals or organizations, often using personal information to appear legitimate.",
+        "indicators_found": [
+          "Email personalized with your name or job title",
+          "References to your company or recent activities",
+          "Specific mentions of colleagues or managers",
+          "Tailored urgency related to your work"
+        ],
+        "prevention_steps": [
+          "Verify sender identity through official channels",
+          "Be suspicious of unexpected urgent requests",
+          "Don't share company details on social media",
+          "Use strong, unique passwords",
+          "Enable multi-factor authentication"
+        ]
+      }
+    ],
+    "relevant_prevention": [
+      "Use strong, unique passwords",
+      "Don't share company details on social media",
+      "Be suspicious of unexpected urgent requests",
+      "Enable multi-factor authentication",
+      "Verify sender identity through official channels"
+    ],
+    "action_summary": {
+      "immediate_actions": [],
+      "follow_up_actions": [],
+      "reporting_suggestion": "Report this email to your IT/Security team with full headers"
+    }
+  },
+  "user_friendly_summary": "\nThis email appears SAFE. \n\nThe email has passed our security checks and shows no major phishing indicators.\nHowever, always use good judgment and verify unexpected requests.\n\nRemember: Be cautious with any email asking for sensitive information.\n            \n\nDetected Warning Signs:\n  \u2022 Return-Path domain does not match From domain\n"
+}

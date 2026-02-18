@@ -1,0 +1,29 @@
+From: billing@amazom-services.com
+To: customer@example.com
+Subject: URGENT: Verify Your Amazon Account
+Date: Mon, 18 Feb 2024 10:30:00 +0000
+Return-Path: <verify@suspicious-domain.tk>
+Message-ID: <fake1234567890@suspicious-domain.tk>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+Dear Amazon Customer,
+
+We have detected unusual activity on your account. For your security, we need you to VERIFY YOUR ACCOUNT IMMEDIATELY.
+
+Your Amazon account has been temporarily LIMITED due to suspicious login attempts.
+
+Click here to verify your account and restore access: http://amazom-verify.com:8080/login?redirect=secure&return_url=paymentinfo
+
+THIS IS URGENT - Your account will be suspended if you do not verify within 24 hours.
+
+Please confirm the following information:
+- Your full name
+- Email address
+- Account password
+- Credit card number and CVV
+
+Best regards,
+Amazon Security Team
+
+IMPORTANT: Do not forward this email to anyone. Keep it confidential.

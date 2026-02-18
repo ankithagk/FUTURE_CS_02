@@ -1,0 +1,292 @@
+{
+  "timestamp": "2026-02-18T21:48:25.845463",
+  "email_preview": {
+    "subject": "URGENT: Wire Transfer Instructions - Confidential",
+    "from": "accounting@ourcompany.com",
+    "to": "finance-team@ourcompany.com"
+  },
+  "analysis_results": {
+    "headers": {
+      "basic_headers": {
+        "from": "accounting@ourcompany.com",
+        "to": "finance-team@ourcompany.com",
+        "subject": "URGENT: Wire Transfer Instructions - Confidential",
+        "date": "Mon, 18 Feb 2024 16:45:00 +0000"
+      },
+      "sender_info": {
+        "from_header": "accounting@ourcompany.com",
+        "return_path": "<from-exec@temporary-email-server.ga>",
+        "from_domain": "ourcompany.com",
+        "return_path_domain": "temporary-email-server.ga",
+        "domains_match": false
+      },
+      "spf_analysis": {
+        "authentication_results": "",
+        "received_spf": "",
+        "spf_pass": false,
+        "spf_fail": false,
+        "spf_neutral": false,
+        "spf_softfail": false
+      },
+      "dkim_analysis": {
+        "dkim_signature_present": false,
+        "dkim_status": "unknown",
+        "dkim_domain": ""
+      },
+      "routing_analysis": {
+        "hop_count": 0,
+        "received_chain": [],
+        "suspicious_routing": false,
+        "origin_ip": ""
+      },
+      "header_risk_score": 0.15
+    },
+    "urls_domains": {
+      "urls_found": [
+        "temporary-email-server.ga",
+        "temp.ga",
+        "ourcompany.com"
+      ],
+      "url_count": 3,
+      "domains_analysis": [
+        {
+          "domain": "temporary-email-server.ga",
+          "reputation": {
+            "domain": "temporary-email-server.ga",
+            "is_legitimate": false,
+            "has_suspicious_tld": true,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "temporary-email-server.ga",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "temporary-email-server.ga",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "temp.ga",
+          "reputation": {
+            "domain": "temp.ga",
+            "is_legitimate": false,
+            "has_suspicious_tld": true,
+            "is_shortener": false,
+            "character_confusion": [],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "temp.ga",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "temp.ga",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "ourcompany.com",
+          "reputation": {
+            "domain": "ourcompany.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "ourcompany.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "ourcompany.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        }
+      ],
+      "shortened_urls": {
+        "detected_shortened_urls": [],
+        "risk_level": "low",
+        "explanation": "Shortened URLs hide destination - impossible to verify legitimacy"
+      },
+      "risk_score": 0.26666666666666666
+    },
+    "content": {
+      "urgency_analysis": {
+        "urgency_keywords_found": [
+          "urgent"
+        ],
+        "keyword_count": 1,
+        "has_urgency_language": true,
+        "risk_level": "medium"
+      },
+      "financial_analysis": {
+        "financial_keywords_found": [
+          "wire transfer",
+          "receipt",
+          "account number",
+          "routing number"
+        ],
+        "suspicious_requests_found": [],
+        "keyword_count": 4,
+        "has_suspicious_requests": false,
+        "risk_level": "high"
+      },
+      "brand_impersonation": {
+        "impersonated_brands": [
+          "bank"
+        ],
+        "brand_count": 1,
+        "has_impersonation": true
+      },
+      "login_prompts": {
+        "login_prompts_found": [],
+        "prompt_count": 0,
+        "has_login_prompt": false,
+        "risk_level": "low"
+      },
+      "grammar_spelling": {
+        "spelling_error_count": 0,
+        "found_errors": [],
+        "ALL_CAPS_word_count": 3,
+        "suspicious_grammar": false
+      },
+      "malicious_indicators": {
+        "malicious_keywords_found": [],
+        "keyword_count": 0,
+        "has_malicious_intent": false,
+        "risk_level": "low"
+      },
+      "email_length": {
+        "total_characters": 579,
+        "total_words": 94,
+        "total_lines": 23,
+        "average_line_length": 25.17391304347826,
+        "is_very_short": false,
+        "is_very_long": false
+      },
+      "html_markers": {
+        "html_markers": {
+          "contains_form": false,
+          "contains_input": false,
+          "contains_password_field": false,
+          "contains_hidden_fields": false,
+          "contains_onclick": false,
+          "contains_javascript": false,
+          "contains_iframe": false
+        },
+        "risk_count": 0,
+        "risk_level": "low"
+      },
+      "content_risk_score": 0.32999999999999996
+    }
+  },
+  "risk_assessment": {
+    "overall_risk_score": 0.23299999999999998,
+    "component_scores": {
+      "header_score": 0.15,
+      "url_domain_score": 0.26666666666666666,
+      "content_score": 0.32999999999999996
+    },
+    "weight_distribution": {
+      "header_analysis": 0.25,
+      "url_domain_analysis": 0.3,
+      "content_analysis": 0.35,
+      "pattern_matching": 0.1
+    },
+    "classification": "Safe",
+    "risk_factors": {
+      "critical_factors": [],
+      "high_risk_factors": [
+        {
+          "category": "Sender Verification",
+          "factor": "Return-Path domain does not match From domain",
+          "severity": "high"
+        },
+        {
+          "category": "Domain Analysis",
+          "factor": "Domain uses suspicious TLD: temporary-email-server.ga",
+          "severity": "high"
+        },
+        {
+          "category": "Domain Analysis",
+          "factor": "Domain uses suspicious TLD: temp.ga",
+          "severity": "high"
+        }
+      ],
+      "medium_risk_factors": [
+        {
+          "category": "Content Analysis",
+          "factor": "Urgency language detected (1 keywords)",
+          "severity": "medium"
+        }
+      ],
+      "low_risk_factors": []
+    },
+    "summary": {
+      "risk_score": 0.23299999999999998,
+      "classification": "Safe",
+      "total_risk_factors": 4,
+      "critical_factors_count": 0,
+      "high_risk_factors_count": 3,
+      "medium_risk_factors_count": 1,
+      "recommendation": "This email appears to be legitimate. Standard email handling is appropriate.",
+      "confidence": "85%"
+    }
+  },
+  "awareness_report": {
+    "title": "Phishing Awareness Report",
+    "detected_techniques": [
+      {
+        "name": "Spear Phishing",
+        "description": "Targeted phishing emails sent to specific individuals or organizations, often using personal information to appear legitimate.",
+        "indicators_found": [
+          "Email personalized with your name or job title",
+          "References to your company or recent activities",
+          "Specific mentions of colleagues or managers",
+          "Tailored urgency related to your work"
+        ],
+        "prevention_steps": [
+          "Verify sender identity through official channels",
+          "Be suspicious of unexpected urgent requests",
+          "Don't share company details on social media",
+          "Use strong, unique passwords",
+          "Enable multi-factor authentication"
+        ]
+      }
+    ],
+    "relevant_prevention": [
+      "Use strong, unique passwords",
+      "Don't share company details on social media",
+      "Be suspicious of unexpected urgent requests",
+      "Enable multi-factor authentication",
+      "Verify sender identity through official channels"
+    ],
+    "action_summary": {
+      "immediate_actions": [],
+      "follow_up_actions": [],
+      "reporting_suggestion": "Report this email to your IT/Security team with full headers"
+    }
+  },
+  "user_friendly_summary": "\nThis email appears SAFE. \n\nThe email has passed our security checks and shows no major phishing indicators.\nHowever, always use good judgment and verify unexpected requests.\n\nRemember: Be cautious with any email asking for sensitive information.\n            \n\nDetected Warning Signs:\n  \u2022 Return-Path domain does not match From domain\n  \u2022 Domain uses suspicious TLD: temporary-email-server.ga\n"
+}

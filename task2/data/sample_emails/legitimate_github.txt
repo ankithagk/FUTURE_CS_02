@@ -1,0 +1,29 @@
+From: support@github.com
+To: developer@example.com
+Subject: Welcome to GitHub
+Date: Mon, 18 Feb 2024 12:00:00 GMT
+Return-Path: <noreply@github.com>
+Message-ID: <welcome-2024@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+Hi there!
+
+Thank you for signing up for GitHub. We're excited to have you in our community.
+
+Your account has been successfully created. You can now create repositories, collaborate on projects, and contribute to open source.
+
+To get started, visit: https://github.com/settings/profile
+
+Here are some helpful resources:
+- Getting started guide: https://docs.github.com/en/get-started
+- GitHub Community: https://github.community
+- 24/7 Support: https://support.github.com
+
+If you didn't create this account, please visit https://github.com/settings/security
+
+Best regards,
+The GitHub Team
+
+---
+This is an automated email. Please don't reply to this message.

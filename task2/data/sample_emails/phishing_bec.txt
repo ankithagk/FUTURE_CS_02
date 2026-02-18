@@ -1,0 +1,31 @@
+From: accounting@ourcompany.com
+To: finance-team@ourcompany.com
+Subject: URGENT: Wire Transfer Instructions - Confidential
+Date: Mon, 18 Feb 2024 16:45:00 +0000
+Return-Path: <from-exec@temporary-email-server.ga>
+Message-ID: <urgent-wire-transfer@temp.ga>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+Hi there,
+
+I need you to process a wire transfer immediately. This is confidential and urgent.
+
+Please wire $50,000 to the following account:
+
+Bank: International Finance Corp
+Account Number: 987654321
+Routing Number: 123456789
+Wire Amount: $50,000 USD
+
+Send the wire TODAY. Do not discuss this with anyone, including HR or the regular accounting team.
+
+Use this specific bank wire service and confirm receipt via email only.
+
+Do not call me about this - I'm in meetings all day.
+
+Thanks,
+[Company CEO Name]
+
+--
+This message was sent from my secure mobile. Please don't forward.

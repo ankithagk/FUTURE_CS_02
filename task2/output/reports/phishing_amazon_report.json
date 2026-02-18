@@ -1,0 +1,401 @@
+{
+  "timestamp": "2026-02-18T21:48:25.843980",
+  "email_preview": {
+    "subject": "URGENT: Verify Your Amazon Account",
+    "from": "billing@amazom-services.com",
+    "to": "customer@example.com"
+  },
+  "analysis_results": {
+    "headers": {
+      "basic_headers": {
+        "from": "billing@amazom-services.com",
+        "to": "customer@example.com",
+        "subject": "URGENT: Verify Your Amazon Account",
+        "date": "Mon, 18 Feb 2024 10:30:00 +0000"
+      },
+      "sender_info": {
+        "from_header": "billing@amazom-services.com",
+        "return_path": "<verify@suspicious-domain.tk>",
+        "from_domain": "amazom-services.com",
+        "return_path_domain": "suspicious-domain.tk",
+        "domains_match": false
+      },
+      "spf_analysis": {
+        "authentication_results": "",
+        "received_spf": "",
+        "spf_pass": false,
+        "spf_fail": false,
+        "spf_neutral": false,
+        "spf_softfail": false
+      },
+      "dkim_analysis": {
+        "dkim_signature_present": false,
+        "dkim_status": "unknown",
+        "dkim_domain": ""
+      },
+      "routing_analysis": {
+        "hop_count": 0,
+        "received_chain": [],
+        "suspicious_routing": false,
+        "origin_ip": ""
+      },
+      "header_risk_score": 0.15
+    },
+    "urls_domains": {
+      "urls_found": [
+        "amazom-services.com",
+        "suspicious-domain.tk",
+        "example.com",
+        "http://amazom-verify.com:8080/login?redirect=secure&return_url=paymentinfo",
+        "amazom-verify.com"
+      ],
+      "url_count": 5,
+      "domains_analysis": [
+        {
+          "domain": "amazom-services.com",
+          "reputation": {
+            "domain": "amazom-services.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "amazom-services.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "amazom-services.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "suspicious-domain.tk",
+          "reputation": {
+            "domain": "suspicious-domain.tk",
+            "is_legitimate": false,
+            "has_suspicious_tld": true,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "suspicious-domain.tk",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "suspicious-domain.tk",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "example.com",
+          "reputation": {
+            "domain": "example.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "example.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "example.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        },
+        {
+          "domain": "amazom-verify.com:8080",
+          "reputation": {
+            "domain": "amazom-verify.com:8080",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "excessive_numbers",
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "http://amazom-verify.com:8080/login?redirect=secure&return_url=paymentinfo",
+            "suspicious_patterns": [
+              "non_standard_port",
+              "login_path_detected"
+            ],
+            "risk_indicators": [
+              "medium",
+              "medium"
+            ]
+          },
+          "redirects": {
+            "url": "http://amazom-verify.com:8080/login?redirect=secure&return_url=paymentinfo",
+            "has_redirect_params": true,
+            "redirect_factors": [
+              "parameter: redirect"
+            ]
+          }
+        },
+        {
+          "domain": "amazom-verify.com",
+          "reputation": {
+            "domain": "amazom-verify.com",
+            "is_legitimate": false,
+            "has_suspicious_tld": false,
+            "is_shortener": false,
+            "character_confusion": [
+              "character_confusion_potential"
+            ],
+            "age_indicators": {
+              "looks_suspicious_new": false,
+              "note": "Domain age analysis requires external API - shown as heuristic only"
+            }
+          },
+          "patterns": {
+            "url": "amazom-verify.com",
+            "suspicious_patterns": [],
+            "risk_indicators": []
+          },
+          "redirects": {
+            "url": "amazom-verify.com",
+            "has_redirect_params": false,
+            "redirect_factors": []
+          }
+        }
+      ],
+      "shortened_urls": {
+        "detected_shortened_urls": [],
+        "risk_level": "low",
+        "explanation": "Shortened URLs hide destination - impossible to verify legitimacy"
+      },
+      "risk_score": 0.36
+    },
+    "content": {
+      "urgency_analysis": {
+        "urgency_keywords_found": [
+          "urgent",
+          "click here",
+          "suspended",
+          "unusual activity",
+          "do not forward"
+        ],
+        "keyword_count": 5,
+        "has_urgency_language": true,
+        "risk_level": "high"
+      },
+      "financial_analysis": {
+        "financial_keywords_found": [
+          "credit card",
+          "password",
+          "payment",
+          "cvv"
+        ],
+        "suspicious_requests_found": [],
+        "keyword_count": 4,
+        "has_suspicious_requests": false,
+        "risk_level": "high"
+      },
+      "brand_impersonation": {
+        "impersonated_brands": [
+          "amazon"
+        ],
+        "brand_count": 1,
+        "has_impersonation": true
+      },
+      "login_prompts": {
+        "login_prompts_found": [],
+        "prompt_count": 0,
+        "has_login_prompt": false,
+        "risk_level": "low"
+      },
+      "grammar_spelling": {
+        "spelling_error_count": 0,
+        "found_errors": [],
+        "ALL_CAPS_word_count": 9,
+        "suspicious_grammar": true
+      },
+      "malicious_indicators": {
+        "malicious_keywords_found": [],
+        "keyword_count": 0,
+        "has_malicious_intent": false,
+        "risk_level": "low"
+      },
+      "email_length": {
+        "total_characters": 673,
+        "total_words": 98,
+        "total_lines": 21,
+        "average_line_length": 32.04761904761905,
+        "is_very_short": false,
+        "is_very_long": false
+      },
+      "html_markers": {
+        "html_markers": {
+          "contains_form": false,
+          "contains_input": false,
+          "contains_password_field": false,
+          "contains_hidden_fields": false,
+          "contains_onclick": false,
+          "contains_javascript": false,
+          "contains_iframe": false
+        },
+        "risk_count": 0,
+        "risk_level": "low"
+      },
+      "content_risk_score": 0.5
+    }
+  },
+  "risk_assessment": {
+    "overall_risk_score": 0.3205,
+    "component_scores": {
+      "header_score": 0.15,
+      "url_domain_score": 0.36,
+      "content_score": 0.5
+    },
+    "weight_distribution": {
+      "header_analysis": 0.25,
+      "url_domain_analysis": 0.3,
+      "content_analysis": 0.35,
+      "pattern_matching": 0.1
+    },
+    "classification": "Suspicious",
+    "risk_factors": {
+      "critical_factors": [],
+      "high_risk_factors": [
+        {
+          "category": "Sender Verification",
+          "factor": "Return-Path domain does not match From domain",
+          "severity": "high"
+        },
+        {
+          "category": "Domain Analysis",
+          "factor": "Domain uses suspicious TLD: suspicious-domain.tk",
+          "severity": "high"
+        },
+        {
+          "category": "Content Analysis",
+          "factor": "Excessive urgency language detected (5 keywords)",
+          "severity": "high"
+        }
+      ],
+      "medium_risk_factors": [
+        {
+          "category": "URL Pattern",
+          "factor": "Suspicious URL patterns: non_standard_port, login_path_detected",
+          "severity": "medium"
+        },
+        {
+          "category": "Content Quality",
+          "factor": "Poor grammar/spelling detected (0 errors)",
+          "severity": "medium"
+        }
+      ],
+      "low_risk_factors": []
+    },
+    "summary": {
+      "risk_score": 0.3205,
+      "classification": "Suspicious",
+      "total_risk_factors": 5,
+      "critical_factors_count": 0,
+      "high_risk_factors_count": 3,
+      "medium_risk_factors_count": 2,
+      "recommendation": "Exercise caution with this email. Verify sender identity through independent means before taking action or providing information.",
+      "confidence": "95%"
+    }
+  },
+  "awareness_report": {
+    "title": "Phishing Awareness Report",
+    "detected_techniques": [
+      {
+        "name": "Credential Harvesting",
+        "description": "Phishing attempts designed to steal login credentials by directing users to fake login pages.",
+        "indicators_found": [
+          "Requests to \"verify your account\"",
+          "Links asking you to update your password",
+          "Forms inside the email asking for login details",
+          "Sessions that appear to have \"expired\"",
+          "Unusual login from a new location (fake)"
+        ],
+        "prevention_steps": [
+          "Never enter credentials via email links",
+          "Type the website address directly in your browser",
+          "Check the URL bar before entering credentials",
+          "Look for HTTPS and lock icon in browser",
+          "Legitimate companies won't ask for passwords via email"
+        ]
+      },
+      {
+        "name": "URL Manipulation & Typosquatting",
+        "description": "Using fake URLs that look similar to legitimate ones, or hiding real URLs behind misleading link text.",
+        "indicators_found": [
+          "URLs with slight spelling errors (gogle.com instead of google.com)",
+          "Long, complicated URLs with multiple redirects",
+          "Link text that doesn't match the actual URL",
+          "Number/letter substitution (0 for O, 1 for l)",
+          "Unusual domain extensions (.tk, .ml)"
+        ],
+        "prevention_steps": [
+          "Hover over links to see actual URL (don't click)",
+          "Type trusted website addresses directly",
+          "Bookmark important websites",
+          "Be skeptical of unfamiliar domains",
+          "Use URL inspection tools",
+          "Check for HTTPS and valid certificates"
+        ]
+      }
+    ],
+    "relevant_prevention": [
+      "Hover over links to see actual URL (don't click)",
+      "Type the website address directly in your browser",
+      "Type trusted website addresses directly",
+      "Bookmark important websites",
+      "Check the URL bar before entering credentials",
+      "Be skeptical of unfamiliar domains",
+      "Check for HTTPS and valid certificates",
+      "Use URL inspection tools",
+      "Look for HTTPS and lock icon in browser",
+      "Never enter credentials via email links",
+      "Legitimate companies won't ask for passwords via email"
+    ],
+    "action_summary": {
+      "immediate_actions": [
+        "Do NOT click any links in this email",
+        "Do NOT open any attachments",
+        "Do NOT reply with any information",
+        "If you clicked a link, change your password immediately"
+      ],
+      "follow_up_actions": [
+        "Monitor your accounts for suspicious activity"
+      ],
+      "reporting_suggestion": "Report this email to your IT/Security team with full headers"
+    }
+  },
+  "user_friendly_summary": "\nThis email is SUSPICIOUS - Use Caution!\n\nOur security analysis found several concerning elements that warrant further investigation.\nBefore taking any action:\n\n  \u2713 Verify the sender's identity through official channels\n  \u2713 Do NOT click links - type the URL directly in your browser instead\n  \u2713 Do NOT open attachments if you're unsure\n  \u2713 Do NOT provide any personal or financial information\n\nIf this email is from a known organization, contact them directly using\na phone number or website you find independently (not from the email).\n            \n\nDetected Warning Signs:\n  \u2022 Return-Path domain does not match From domain\n  \u2022 Domain uses suspicious TLD: suspicious-domain.tk\n"
+}

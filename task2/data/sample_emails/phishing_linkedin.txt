@@ -1,0 +1,21 @@
+From: linkedin@linkedin.com
+To: john.doe@example.com
+Subject: Someone asked for your attention
+Date: Mon, 18 Feb 2024 09:00:00 +0000
+Return-Path: <noreply@linkedin.com>
+Message-ID: <social-alert-123@mail.linkedin.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+Hi John,
+
+Someone requested to connect with you on LinkedIn, but we need to verify your account first.
+
+Verify your LinkedIn credentials here: https://www.linkedin-verify.net/login
+
+Who can contact you? Update your settings to confirm your identity.
+
+Verify now: https://www.linkedin-verify.net/login?token=abc123&redirect=settings
+
+Best,
+LinkedIn Team

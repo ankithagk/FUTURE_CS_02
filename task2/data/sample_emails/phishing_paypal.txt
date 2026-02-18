@@ -1,0 +1,27 @@
+From: support@paypal.com
+To: customer@example.com
+Subject: Your PayPal Account Has Been Limited
+Date: Mon, 18 Feb 2024 11:20:00 +0000
+Return-Path: <support@paypal.com>
+Message-ID: <support-2024@paypal.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+Hello,
+
+Your PayPal account has been limited due to unusual activity. Please click below to restore your account:
+
+VERIFY YOUR ACCOUNT NOW: https://paypal-security-verify.com/login
+
+Please have ready:
+- Your email address
+- Your password
+- Your credit card information
+- Your Social Security Number
+
+Account will be permanently closed in 48 hours if not verified.
+
+PayPal Support Team
+
+---
+Note: This is not an official PayPal domain. For security purposes, all account verifications should be done outside of email.

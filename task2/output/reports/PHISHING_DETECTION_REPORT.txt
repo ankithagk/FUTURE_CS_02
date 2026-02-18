@@ -1,0 +1,318 @@
+================================================================================
+PHISHING EMAIL DETECTION & AWARENESS SYSTEM - DETAILED REPORT
+================================================================================
+
+Generated: 2026-02-18 21:48:25
+
+Total Emails Analyzed: 9
+Phishing: 0 | Suspicious: 1 | Safe: 8
+
+--------------------------------------------------------------------------------
+EMAIL ANALYSIS DETAILS
+--------------------------------------------------------------------------------
+
+
+================================================================================
+EMAIL: legitimate_bank_alert.txt
+================================================================================
+
+From: noreply@notification.bank-name.com
+To: customer@example.com
+Subject: Transaction Alert - Unusual Activity
+
+CLASSIFICATION: Safe
+Risk Score: 22.00%
+Confidence: 70%
+
+Component Scores:
+  Header Analysis: 15.00%
+  URL/Domain Analysis: 20.00%
+  Content Analysis: 35.00%
+
+⚠️  HIGH RISK FACTORS:
+  [Sender Verification] Return-Path domain does not match From domain
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+  Detected Warning Signs:
+    • Return-Path domain does not match From domain
+
+================================================================================
+EMAIL: legitimate_benefits.txt
+================================================================================
+
+From: hr@company.com
+To: all-staff@company.com
+Subject: New Health Insurance Plan Enrollment - Action Required
+
+CLASSIFICATION: Safe
+Risk Score: 4.00%
+Confidence: 60%
+
+Component Scores:
+  Header Analysis: 0.00%
+  URL/Domain Analysis: 13.33%
+  Content Analysis: 0.00%
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+
+================================================================================
+EMAIL: legitimate_github.txt
+================================================================================
+
+From: support@github.com
+To: developer@example.com
+Subject: Welcome to GitHub
+
+CLASSIFICATION: Safe
+Risk Score: 6.00%
+Confidence: 60%
+
+Component Scores:
+  Header Analysis: 0.00%
+  URL/Domain Analysis: 20.00%
+  Content Analysis: 0.00%
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+
+================================================================================
+EMAIL: legitimate_project_update.txt
+================================================================================
+
+From: jane.smith@company.com
+To: john.doe@company.com
+Subject: Project Update - Q1 Deliverables
+
+CLASSIFICATION: Safe
+Risk Score: 2.00%
+Confidence: 60%
+
+Component Scores:
+  Header Analysis: 0.00%
+  URL/Domain Analysis: 6.67%
+  Content Analysis: 0.00%
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+
+================================================================================
+EMAIL: phishing_amazon.txt
+================================================================================
+
+From: billing@amazom-services.com
+To: customer@example.com
+Subject: URGENT: Verify Your Amazon Account
+
+CLASSIFICATION: Suspicious
+Risk Score: 32.05%
+Confidence: 95%
+
+Component Scores:
+  Header Analysis: 15.00%
+  URL/Domain Analysis: 36.00%
+  Content Analysis: 50.00%
+
+⚠️  HIGH RISK FACTORS:
+  [Sender Verification] Return-Path domain does not match From domain
+  [Domain Analysis] Domain uses suspicious TLD: suspicious-domain.tk
+  [Content Analysis] Excessive urgency language detected (5 keywords)
+
+RECOMMENDATION:
+  Exercise caution with this email. Verify sender identity through independent means before taking action or providing information.
+
+USER-FRIENDLY SUMMARY:
+  This email is SUSPICIOUS - Use Caution!
+  Our security analysis found several concerning elements that warrant further investigation.
+  Before taking any action:
+    ✓ Verify the sender's identity through official channels
+    ✓ Do NOT click links - type the URL directly in your browser instead
+    ✓ Do NOT open attachments if you're unsure
+    ✓ Do NOT provide any personal or financial information
+  If this email is from a known organization, contact them directly using
+  a phone number or website you find independently (not from the email).
+  Detected Warning Signs:
+    • Return-Path domain does not match From domain
+    • Domain uses suspicious TLD: suspicious-domain.tk
+
+================================================================================
+EMAIL: phishing_bec.txt
+================================================================================
+
+From: accounting@ourcompany.com
+To: finance-team@ourcompany.com
+Subject: URGENT: Wire Transfer Instructions - Confidential
+
+CLASSIFICATION: Safe
+Risk Score: 23.30%
+Confidence: 85%
+
+Component Scores:
+  Header Analysis: 15.00%
+  URL/Domain Analysis: 26.67%
+  Content Analysis: 33.00%
+
+⚠️  HIGH RISK FACTORS:
+  [Sender Verification] Return-Path domain does not match From domain
+  [Domain Analysis] Domain uses suspicious TLD: temporary-email-server.ga
+  [Domain Analysis] Domain uses suspicious TLD: temp.ga
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+  Detected Warning Signs:
+    • Return-Path domain does not match From domain
+    • Domain uses suspicious TLD: temporary-email-server.ga
+
+================================================================================
+EMAIL: phishing_linkedin.txt
+================================================================================
+
+From: linkedin@linkedin.com
+To: john.doe@example.com
+Subject: Someone asked for your attention
+
+CLASSIFICATION: Safe
+Risk Score: 14.29%
+Confidence: 85%
+
+Component Scores:
+  Header Analysis: 0.00%
+  URL/Domain Analysis: 24.29%
+  Content Analysis: 20.00%
+
+⚠️  HIGH RISK FACTORS:
+  [Brand Impersonation] Multiple brand impersonations detected: linkedin, irs
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+  Detected Warning Signs:
+    • Multiple brand impersonations detected: linkedin, irs
+
+================================================================================
+EMAIL: phishing_microsoft.txt
+================================================================================
+
+From: security@microsfot.com
+To: user@company.com
+Subject: Microsoft Account - Confirm Your Identity
+
+CLASSIFICATION: Safe
+Risk Score: 19.40%
+Confidence: 95%
+
+Component Scores:
+  Header Analysis: 0.00%
+  URL/Domain Analysis: 32.00%
+  Content Analysis: 28.00%
+
+⚠️  HIGH RISK FACTORS:
+  [Domain Analysis] URL shortener detected: bit.ly
+  [Domain Analysis] URL shortener detected: bit.ly
+  [Domain Analysis] Shortened URLs found: 1 URL(s)
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+  Detected Warning Signs:
+    • URL shortener detected: bit.ly
+    • URL shortener detected: bit.ly
+
+================================================================================
+EMAIL: phishing_paypal.txt
+================================================================================
+
+From: support@paypal.com
+To: customer@example.com
+Subject: Your PayPal Account Has Been Limited
+
+CLASSIFICATION: Safe
+Risk Score: 22.17%
+Confidence: 85%
+
+Component Scores:
+  Header Analysis: 0.00%
+  URL/Domain Analysis: 23.75%
+  Content Analysis: 43.00%
+
+RECOMMENDATION:
+  This email appears to be legitimate. Standard email handling is appropriate.
+
+USER-FRIENDLY SUMMARY:
+  This email appears SAFE. 
+  The email has passed our security checks and shows no major phishing indicators.
+  However, always use good judgment and verify unexpected requests.
+  Remember: Be cautious with any email asking for sensitive information.
+
+
+================================================================================
+KEY PHISHING INDICATORS
+================================================================================
+
+  • 1. SPF/DKIM/DMARC Authentication Failures
+  • 2. Domain Mismatches (Return-Path vs From)
+  • 3. Suspicious URL Patterns (IP addresses, ports, encoding)
+  • 4. URL Shorteners Hiding True Destination
+  • 5. Urgency Language and Pressure Tactics
+  • 6. Login Prompts Requesting Credentials
+  • 7. Brand Impersonation
+  • 8. Requests for Sensitive Information
+  • 9. Poor Grammar and Spelling
+  • 10. HTML with Forms or JavaScript
+
+
+================================================================================
+PREVENTION GUIDELINES
+================================================================================
+
+  ✓ Always verify sender identity through independent channels
+  ✓ Never click links from unexpected emails - type URLs directly
+  ✓ Never share passwords, credit cards, or personal info via email
+  ✓ Be suspicious of urgent or threatening language
+  ✓ Check URLs by hovering before clicking
+  ✓ Use multi-factor authentication on important accounts
+  ✓ Keep software and operating systems updated
+  ✓ Use antivirus and email security tools
+  ✓ Train yourself and your team on phishing awareness
+  ✓ Report suspicious emails to your IT/Security team

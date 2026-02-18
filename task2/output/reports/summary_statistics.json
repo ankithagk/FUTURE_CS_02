@@ -1,0 +1,16 @@
+{
+  "analysis_date": "2026-02-18T21:48:25.868376",
+  "summary": {
+    "total_emails": 9,
+    "phishing": 0,
+    "suspicious": 1,
+    "safe": 8,
+    "errors": 0
+  },
+  "average_risk_score": 0.1613452380952381,
+  "classification_breakdown": {
+    "phishing": 0,
+    "suspicious": 1,
+    "safe": 8
+  }
+}

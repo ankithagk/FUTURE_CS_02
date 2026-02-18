@@ -1,0 +1,27 @@
+From: security@microsfot.com
+To: user@company.com
+Subject: Microsoft Account - Confirm Your Identity
+Date: Mon, 18 Feb 2024 14:15:00 +0000
+Return-Path: <noreply@microsfot.com>
+Message-ID: <123456@mail.microsfot.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+Dear Microsoft User,
+
+For security reasons, we're asking you to confirm your identity. Unusual activity has been detected on your account.
+
+CLICK HERE TO VERIFY: http://bit.ly/2nXkQwP (shortened URL redirecting to fake login)
+
+We need you to verify:
+- Username
+- Password  
+- Recovery email address
+- Phone number
+
+This verification is REQUIRED to keep your account active.
+
+Regards,
+Microsoft Security Department
+
+P.S. Do not call or use phone support. This email link is the only valid verification method.
